@@ -1,8 +1,8 @@
 class TopCleaner < Formula
   desc "See what is eating your disk and your RAM"
   homepage "https://github.com/Raoul-cpr/top-cleaner"
-  url "https://github.com/Raoul-cpr/top-cleaner/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "0be4ff327ed0729af128f2864146014cd71aa089902da0ce11425ad4253d4e88"
+  url "https://github.com/Raoul-cpr/top-cleaner/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "abb778545738b484307128c11904fa2642b6baee86a8d15cb471bbaca5d4e077"
   license "MIT"
   head "https://github.com/Raoul-cpr/top-cleaner.git", branch: "main"
 
