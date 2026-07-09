@@ -6,9 +6,9 @@ class TopCleaner < Formula
   license "MIT"
   head "https://github.com/Raoul-cpr/top-cleaner.git", branch: "main"
 
+  depends_on "go" => :build
   # Disk sizing, memory stats and the cache registry are all macOS-specific.
   depends_on :macos
-  depends_on "go" => :build
 
   def install
     system "go", "build", *std_go_args(ldflags: "-s -w")
